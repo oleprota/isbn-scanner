@@ -257,6 +257,7 @@ body:has(#scanner:not([hidden])) #status:empty {
   display: block;
 }
 #result:not(:empty) {
+  scroll-margin-top: 0.75rem;
   margin-top: 1.5rem;
 } /* the same gap as between the lists */
 #status.error {
