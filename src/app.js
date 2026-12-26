@@ -100,6 +100,7 @@ const openBook = (book) => {
     input.value = book.isbn;
     search(book.isbn, { move: false, via: 'list' });
   } else showPicked(book);
+  result.scrollIntoView({ block: 'nearest' }); // the card is above the lists: a row far down would open it out of sight
 };
 const listElements = (id) => ({
   section: document.getElementById(id),
